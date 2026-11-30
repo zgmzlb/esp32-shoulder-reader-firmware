@@ -4,8 +4,9 @@
 #define READER_WIFI_SSID "your-hotspot-name"
 #define READER_WIFI_PASSWORD "your-hotspot-password"
 #define READER_DEVICE_ID "your-device-id"
-#define READER_API_HOST "jerrywumodelscope-picture-book-reading-server.ms.show"
-#define READER_CLIENT_ENDPOINT "https://" READER_API_HOST "/api/v1/devices/" READER_DEVICE_ID "/page-turning"
+#define READER_API_HOST "47.102.199.230"
+#define READER_API_PORT 7860
+#define READER_CLIENT_ENDPOINT "http://" READER_API_HOST ":7860/api/v1/devices/" READER_DEVICE_ID "/page-turning"
 #define READER_SERIAL_FALLBACK 0
 
 // Optional, only if the server has DEVICE_TOKEN enabled:
